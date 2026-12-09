@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 class Coffee:
     def __init__(self, size, price):
         self._size = None
@@ -26,5 +24,3 @@ coffee = Coffee("Medium", 5)
 print(coffee.size, coffee.price)
 coffee.tip()
 print(coffee.price)
-
-bad_coffee = Coffee("Huge", 5)
