@@ -1,6 +1,8 @@
 class Book:
     def __init__(self, title, page_count):
         self.title = title
+        # Start with no value, then set it through the setter below
+        # so the integer check runs.
         self._page_count = None
         self.page_count = page_count
     pass
@@ -11,6 +13,7 @@ class Book:
 
     @page_count.setter
     def page_count(self, value):
+         # Only accept whole numbers; otherwise tell the user why.
         if isinstance(value, int):
             self._page_count = value
         else:
