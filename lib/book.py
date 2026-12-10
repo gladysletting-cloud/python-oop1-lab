@@ -20,7 +20,7 @@ class Book:
             print("page_count must be an integer")
 
     def turn_page(self):
-        print("Flipping the page...wow, you read fast")
+        print("Flipping the page...wow, you read fast!")
 
 book = Book("Atomic Habits", 320)
 print(book.title, book.page_count)
